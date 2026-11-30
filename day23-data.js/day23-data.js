@@ -1,0 +1,8 @@
+window.COURSE_LESSONS.push({
+ day:23,title:'退换商品与说明问题',category:'加拿大购物英语',summary:'在商店说明商品问题、询问退换政策，并礼貌地请求退款或更换。',
+ vocab:[['return','退还；退货','I’d like to return this jacket.','我想退这件夹克。'],['exchange','更换；交换','Could I exchange it for a larger size?','我可以换一件大一号的吗？'],['receipt','收据','Do you still have the receipt?','你还留着收据吗？'],['refund','退款','Would it be possible to get a refund?','可以退款吗？'],['defective','有瑕疵的；有故障的','The headphones are defective.','这副耳机有故障。']],
+ dialogue:[['Customer','Hi, I bought these headphones here last week.','你好，我上周在这里买了这副耳机。'],['Staff','What seems to be the problem?','有什么问题吗？'],['Customer','They’re defective. The left side doesn’t work.','它们有故障，左边不响。'],['Staff','Do you have the receipt?','你有收据吗？'],['Customer','Yes. Could I exchange them for a new pair?','有。我可以换一副新的吗？'],['Staff','Of course. We can exchange them or give you a refund.','当然可以。我们可以给你换货或退款。']],
+ ielts:{part:'Part 1',prompt:'Do you prefer shopping online or in stores?',zh:'你更喜欢网上购物还是去实体店购物？',tips:'先说你的偏好，再解释便利、选择或试用体验。',sample:'I usually prefer shopping in stores because I can try things on and check the quality. For books and household items, though, I often shop online.'},
+ translation:{prompt:'把这句话翻译成英文：我想把这副有故障的耳机退掉。',answers:['i would like to return these defective headphones','i’d like to return these defective headphones','i want to return these defective headphones'],explain:'I’d like to… 是礼貌表达；defective 表示“有瑕疵的、有故障的”。'},
+ check:{prompt:'你想把商品换成大一号的，应该怎么说？',options:['Could I exchange it for a larger size?','Could I make a reservation?','Where is the bus stop?','I would like to deposit cash.'],answer:'Could I exchange it for a larger size?',explain:'exchange something for… 表示“用某物换成……”。'}
+});
